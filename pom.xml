@@ -10,10 +10,10 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.spring</groupId>
-	<artifactId>Rathi_Sir_Project-1</artifactId>
+	<artifactId>khooya-paaya</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Rathi_Sir_Project-1</name>
-	<description>Demo project for Spring Boot</description>
+	<name>khooya-paaya</name>
+	<description>Khooya Paaya - Lost &amp; Found portal built with Spring Boot</description>
 	<properties>
 		<java.version>17</java.version>
 	</properties>
