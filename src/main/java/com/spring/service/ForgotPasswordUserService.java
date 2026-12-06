@@ -18,7 +18,8 @@ public class ForgotPasswordUserService {
 	{
 		boolean f = false;
 		
-		String from = "guruvachanindian@gmail.com";
+//		String from = "guruvachanindian@gmail.com";
+		String from = "nayaksachin7017@gmail.com";
 		
 		String host = "smtp.gmail.com";
 		
@@ -36,7 +37,8 @@ public class ForgotPasswordUserService {
 			protected PasswordAuthentication getPasswordAuthentication() {
 				
 		         
-				return new PasswordAuthentication("guruvachanindian@gmail.com", "zibt mftn zlwx qbzv");
+//				return new PasswordAuthentication("guruvachanindian@gmail.com", "zibt mftn zlwx qbzv");
+				return new PasswordAuthentication("nayaksachin7017@gmail.com", "bone oist oglz wjpa");
 			}
 			
 			
